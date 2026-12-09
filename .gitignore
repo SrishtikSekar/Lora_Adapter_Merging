@@ -1,1 +1,23 @@
 /home/gsrishtik/Desktop/WSAI/Lora_Adapter_Merging/notebooks/Lorax_Implementation/3-Different-Dataset-Adapter-2/.claude/
+
+# Local credentials and authentication files
+.env
+.env.*
+!.env.example
+!.env.template
+.netrc
+.pypirc
+kaggle.json
+.kaggle/
+.aws/
+
+# Local tool state, caches and experiment-service files
+.kilo/
+.claude/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+wandb/
+.wandb/
